@@ -1,7 +1,7 @@
 #!/bin/bash
 
 # Claude Code Notify Hook - Installation Script
-# https://github.com/user/claude-code-notify-hook
+# https://github.com/yizhishuai/claude-code-notify-hook
 
 set -e
 

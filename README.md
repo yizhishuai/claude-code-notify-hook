@@ -30,7 +30,7 @@ Automatically get notified when Claude Code completes a task, with one-click jum
 
 ```bash
 # One-line install
-curl -fsSL https://raw.githubusercontent.com/user/claude-code-notify-hook/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/yizhishuai/claude-code-notify-hook/main/install.sh | bash
 ```
 
 Or manually:
@@ -44,7 +44,7 @@ mkdir -p ~/.claude/hooks
 
 # 3. Download script
 curl -o ~/.claude/hooks/notify-task-complete.sh \
-  https://raw.githubusercontent.com/user/claude-code-notify-hook/main/notify-task-complete.sh
+  https://raw.githubusercontent.com/yizhishuai/claude-code-notify-hook/main/notify-task-complete.sh
 chmod +x ~/.claude/hooks/notify-task-complete.sh
 
 # 4. Add to Claude Code settings
@@ -122,7 +122,7 @@ Claude Code 任务完成时自动弹窗提醒，点击通知一键跳转回终�
 
 ```bash
 # 一键安装
-curl -fsSL https://raw.githubusercontent.com/user/claude-code-notify-hook/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/yizhishuai/claude-code-notify-hook/main/install.sh | bash
 ```
 
 或手动安装：
@@ -136,7 +136,7 @@ mkdir -p ~/.claude/hooks
 
 # 3. 下载脚本
 curl -o ~/.claude/hooks/notify-task-complete.sh \
-  https://raw.githubusercontent.com/user/claude-code-notify-hook/main/notify-task-complete.sh
+  https://raw.githubusercontent.com/yizhishuai/claude-code-notify-hook/main/notify-task-complete.sh
 chmod +x ~/.claude/hooks/notify-task-complete.sh
 
 # 4. 配置 Claude Code settings
